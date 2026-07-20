@@ -1,0 +1,14 @@
+C:\OCR_Text_helper_for_rust\OCR_text_help\my_binary_project_rust\target\debug\deps\serde-c1f67c3ed946182d.d: C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\OCR_Text_helper_for_rust\OCR_text_help\my_binary_project_rust\target\debug\build\serde-9c8202d9fe2ae3da\out/private.rs
+
+C:\OCR_Text_helper_for_rust\OCR_text_help\my_binary_project_rust\target\debug\deps\libserde-c1f67c3ed946182d.rlib: C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\OCR_Text_helper_for_rust\OCR_text_help\my_binary_project_rust\target\debug\build\serde-9c8202d9fe2ae3da\out/private.rs
+
+C:\OCR_Text_helper_for_rust\OCR_text_help\my_binary_project_rust\target\debug\deps\libserde-c1f67c3ed946182d.rmeta: C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs C:\OCR_Text_helper_for_rust\OCR_text_help\my_binary_project_rust\target\debug\build\serde-9c8202d9fe2ae3da\out/private.rs
+
+C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\lib.rs:
+C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\integer128.rs:
+C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\mod.rs:
+C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\de.rs:
+C:\Users\cbdra\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.229\src\private\ser.rs:
+C:\OCR_Text_helper_for_rust\OCR_text_help\my_binary_project_rust\target\debug\build\serde-9c8202d9fe2ae3da\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\OCR_Text_helper_for_rust\\OCR_text_help\\my_binary_project_rust\\target\\debug\\build\\serde-9c8202d9fe2ae3da\\out
